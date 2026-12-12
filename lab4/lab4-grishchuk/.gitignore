@@ -1,0 +1,15 @@
+ca/
+out/
+keys/
+openssl.cnf
+*.key
+*.crt
+*.pem
+*.crl
+*.csr
+*.old
+*.srl
+*.attr
+index.txt
+serial
+crlnumber
